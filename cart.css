@@ -1,0 +1,35 @@
+body {
+    background-color:#c7828d;
+}
+#cart-count{
+  text-align: start;
+  font-size: 30px;
+}
+.cart {
+  background-color: #FFE4E1; /* لون بينك فاتح */
+}
+
+.close-button{
+  width: 70px;
+  background-color: #FF69B4; /* تغيير الأحمر إلى وردي داكن */
+  color: white;
+}
+.checkout{
+  text-align: center;
+}
+#checkout{
+  background-color: #FF69B4; /* تغيير الأخضر إلى وردي داكن */
+}
+@media only screen and (max-width: 768px) {
+  .each-price{
+    font-size: 15px;
+  }
+  .each-total{
+    font-size: 15px;
+    margin-top: 27px;
+  }
+  .each-quantity{
+    font-size: 15px;
+    margin-right: 28px;
+  }
+}

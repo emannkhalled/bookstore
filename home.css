@@ -1,0 +1,230 @@
+body {
+    background-color:#c7828d;
+}
+
+/* navbar */
+#logo{
+    color: #FF69B4; /* تغيير اللون إلى وردي داكن */
+     font-size: 30px;
+}
+#nav{
+  
+    background-color:#FFB6C1;
+        font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;               
+  padding: 40px;
+}
+
+.card {
+  background-color: #E0D8B0; /* تغيير الرمادي إلى بيج متوسط */
+  width: 220px;        
+  height: 500px;      
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card-text{
+    color: #333333; /* تغيير الأبيض إلى رمادي داكن */
+}
+
+.search-box{
+    width: fit-content;
+    height: fit-content;
+    position: relative;
+    margin-left: 55px;
+}
+.input-search {
+  height: 50px;
+  width: 300px; 
+  border-style: none;
+  padding: 10px;
+  font-size: 18px;
+  letter-spacing: 2px;
+  outline: none;
+  border-radius: 25px;
+  background-color: #FFB6C1; /* تغيير اللون إلى وردي متوسط */
+  padding-right: 40px;
+  color: #fff;
+  transition: all .5s ease-in-out;
+}
+
+.input-search::placeholder{
+    color:rgba(255,255,255,.5);
+    font-size: 18px;
+    letter-spacing: 2px;
+    font-weight: 100;
+}
+.btn-search{
+    width: 50px;
+    height: 50px;
+    border-style: none;
+    font-size: 20px;
+    font-weight: bold;
+    outline: none;
+    cursor: pointer;
+    border-radius: 50%;
+    position: absolute;
+    right: 0px;
+    color:#ffffff ;
+    background-color:transparent;
+    pointer-events: painted;  
+}
+
+/* footer */
+footer {
+    background-color: #333333; /* تغيير الأسود إلى رمادي داكن */
+    color: #fff;
+    font-size: 14px;
+    bottom: 0;
+    position: fixed;
+    left: 0;
+    right: 0;
+    text-align: center;
+    z-index: 999;
+}
+
+footer p {
+    margin: 10px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida  Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+footer .fa-heart{
+    color: #FF69B4; /* تغيير الأحمر إلى وردي داكن */
+}
+footer .fa-dev{
+    color: #fff;
+}
+footer .fa-twitter-square{
+  color:#FFB6C1; /* تغيير الأزرق إلى وردي متوسط */
+}
+footer .fa-instagram{
+  color: #FF69B4; /* تغيير الوردي إلى وردي داكن */
+}
+fotter .fa-linkedin{
+  color:#FFB6C1; /* تغيير الأزرق إلى وردي متوسط */
+}
+footer .fa-codepen{
+  color:#fff
+}
+footer a {
+    color: #FFB6C1; /* تغيير الأزرق إلى وردي متوسط */
+    text-decoration: none;
+  margin-right:5px;
+}
+.youtubeBtn{
+    position: fixed;
+    left: 50%;
+  transform:translatex(-50%);
+    bottom: 45px;
+    cursor: pointer;
+    transition: all .3s;
+    vertical-align: middle;
+    text-align: center;
+    display: inline-block;
+}
+.youtubeBtn i{
+   font-size:20px;
+  float:left;
+}
+.youtubeBtn a{
+    color:#FF69B4; /* تغيير الأحمر إلى وردي داكن */
+    animation: youtubeAnim 1000ms linear infinite;
+  float:right;
+}
+.youtubeBtn a:hover{
+  color:#FFB6C1; /* تغيير الأحمر الداكن إلى وردي متوسط */
+  transition:all .3s ease-in-out;
+  text-shadow: none;
+}
+.youtubeBtn i:active{
+  transform:scale(.9);
+  transition:all .3s ease-in-out;
+}
+.youtubeBtn span{
+    font-family: 'Lato';
+    font-weight: normal;
+    color: #fff;
+    display: block;
+    font-size: 12px;
+    float: right;
+    line-height: 20px;
+    padding-left: 5px;
+}
+
+@keyframes youtubeAnim{
+  0%,100%{
+    color:#FFB6C1; /* تغيير الأحمر الداكن إلى وردي متوسط */
+  }
+  50%{
+    color:#FF69B4; /* تغيير الأحمر إلى وردي داكن */
+  }
+}
+/* footer */
+
+.cart{
+  background-color: #FF69B4; /* تغيير الأحمر إلى وردي داكن */
+}
+
+.cart-btn{
+  background-color: #FF69B4; /* تغيير الأزرق إلى وردي داكن */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: absolute;
+  bottom: 10px;
+}
+
+.price{
+  color: #FF69B4; /* تغيير الأخضر إلى وردي داكن */
+}
+
+#cart{
+  display: flex;
+}
+#cart-logo{
+  padding-right: 3px;
+  position: relative;
+  bottom: 2px;
+  color: #333333; /* تغيير الأسود إلى رمادي داكن */
+}
+
+.fav{
+  text-align: end;
+}
+.favv{
+  background-color: #FF69B4; /* تغيير الأحمر الداكن إلى وردي داكن */
+  border-radius: 50%;
+}
+
+#favorites{
+  display: flex;
+  margin-right: 30px;
+}
+#favorites-logo{
+  padding-right: 3px;
+  position: relative;
+  bottom: 2px;
+  color: #333333; /* تغيير الأسود إلى رمادي داكن */
+}
+.cart-btn:hover{
+  background-color: #FFB6C1; /* تغيير الأخضر إلى وردي متوسط */
+}

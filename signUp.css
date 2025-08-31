@@ -1,0 +1,30 @@
+body {
+    background-color:#c7828d;
+}
+
+.gradient-custom-2 {
+    /* fallback for old browsers */
+    background: #FFD1DC; /* تغيير اللون إلى وردي فاتح */
+    
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: -webkit-linear-gradient(to right, #FFB6C1, #FF69B4, #FFD1DC, #FFB6C1); /* تغيير التدرج اللوني إلى درجات الوردي */
+    
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    background: linear-gradient(to right, #FFB6C1, #FF69B4, #FFD1DC, #FFB6C1); /* تغيير التدرج اللوني إلى درجات الوردي */
+}
+    
+@media (min-width: 768px) {
+    .gradient-form {
+        height: 100vh !important;
+    }
+}
+@media (min-width: 769px) {
+    .gradient-custom-2 {
+        border-top-right-radius: .3rem;
+        border-bottom-right-radius: .3rem;
+    }
+}
+
+.gradient-custom-2 {
+  background: #FF69B4; /* تغيير الأسود إلى وردي داكن */
+}

@@ -1,0 +1,144 @@
+body {
+    background-color:#c7828d;
+}
+
+/* navbar */
+#logo{
+    color: #FF69B4; /* تغيير الأحمر إلى وردي داكن */
+     font-size: 30px;
+}
+#nav{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#cards{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    height: 250px;
+    justify-content: flex-end;
+    justify-content: space-between;
+    padding: 20px;
+}
+.card{
+    background-color: #E0D8B0; /* تغيير الرمادي إلى بيج متوسط */
+    height: 700px;
+}
+img{
+    height: 400px;
+}
+
+.card-text{
+    color: #333333; /* تغيير الأبيض إلى رمادي داكن */
+}
+
+.cart{
+  background-color: #FF69B4; /* تغيير الأحمر إلى وردي داكن */
+}
+
+.cart-btn{
+  background-color: #FF69B4; /* تغيير الأزرق إلى وردي داكن */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: absolute;
+  bottom: 10px;
+}
+
+.price{
+  color: #FF69B4; /* تغيير الأخضر إلى وردي داكن */
+}
+
+#cart{
+  display: flex;
+}
+#cart-logo{
+  padding-right: 3px;
+  position: relative;
+  bottom: 2px;
+  color: #333333; /* تغيير الأسود إلى رمادي داكن */
+}
+
+#favorites{
+  display: flex;
+  margin-right: 30px;
+}
+#favorites-logo{
+  padding-right: 3px;
+  position: relative;
+  bottom: 2px;
+  color: #333333; /* تغيير الأسود إلى رمادي داكن */
+}
+
+.fav{
+  text-align: end;
+  background-color: transparent; /* تغيير اللون إلى شفاف */
+}
+.favv{
+  background-color: #FF69B4; /* تغيير الأحمر الداكن إلى وردي داكن */
+  border-radius: 50%;
+}
+
+#img{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+
+#info{
+    margin-top: 20px;
+    color: #333333; /* تغيير الأبيض إلى رمادي داكن */
+    margin-left: 20px;
+}
+
+#h3{
+    margin-left: 35px;
+    margin-bottom: 100px;
+    font-size: 30px;
+}
+
+#me{
+    color: #333333; /* تغيير الأبيض إلى رمادي داكن */
+    font-size: 16px;
+    margin-top: 80px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.info{
+    margin-left: 35px;
+}
+h2{
+    margin-left: 15px;
+}
+
+div.gallery {
+    margin: 5px;
+    border: 1px solid #FFB6C1; /* تغيير لون الحدود إلى وردي متوسط */
+    float: left;
+    width: 250px;
+}
+
+div.gallery:hover {
+    border: 1px solid #FF69B4; /* تغيير لون الحدود عند التحويم إلى وردي داكن */
+}
+
+div.gallery img {
+    width: 100%;
+    height: auto;
+}
+
+div.desc {
+    padding: 15px;
+    text-align: center;
+}
+
+#gallery{
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 90px;
+    margin-right: 80px;
+}
