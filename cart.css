@@ -1,35 +1,44 @@
 body {
-    background-color:#c7828d;
-}
-#cart-count{
-  text-align: start;
-  font-size: 30px;
-}
-.cart {
-  background-color: #FFE4E1; /* لون بينك فاتح */
+  background-color: #f8f9fa;
+  font-family: 'Mukta', sans-serif;
 }
 
-.close-button{
-  width: 70px;
-  background-color: #FF69B4; /* تغيير الأحمر إلى وردي داكن */
+.cart {
+  max-width: 950px;
+}
+
+.cart h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.cart-img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  border-radius: 8px;
+}
+
+.btn-pink {
+  background-color: #ff69b4;
   color: white;
+  font-weight: bold;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: 0.3s;
 }
-.checkout{
+
+.btn-pink:hover {
+  background-color: #ff1493;
+  color: #fff;
+}
+
+.product-header {
+  background-color: #ffe4f1;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+input[type="number"] {
   text-align: center;
-}
-#checkout{
-  background-color: #FF69B4; /* تغيير الأخضر إلى وردي داكن */
-}
-@media only screen and (max-width: 768px) {
-  .each-price{
-    font-size: 15px;
-  }
-  .each-total{
-    font-size: 15px;
-    margin-top: 27px;
-  }
-  .each-quantity{
-    font-size: 15px;
-    margin-right: 28px;
-  }
 }
